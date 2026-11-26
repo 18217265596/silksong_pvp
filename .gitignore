@@ -1,0 +1,4 @@
+/dist/
+/BepInEx/
+*.log
+/游戏路径.txt
